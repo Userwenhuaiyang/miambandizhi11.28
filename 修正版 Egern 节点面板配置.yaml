@@ -1,0 +1,13 @@
+name: "节点面板"
+description: "Egern 版节点面板（经典中号）：当前节点出口 IP 与健康分、延迟实测与历史折线、订阅用量。Env：POLICY 指定策略名（留空测当前节点），SUB_URL 订阅地址（填了才显示用量），SUB_NAME 订阅显示名。点小组件打开 Egern 连接列表。注意：Egern 不向小组件提供节点名、流量和切节点/切模式接口，所以面板是只读诊断，不能在小组件上切节点。"
+author: "楠楠"
+homepage: "https://github.com/Userwenhuaiyang/miambandizhi11.28"
+icon: "globe"
+scriptings:
+  - generic:
+      name: "egern-panel-widget"
+      script_url: "https://raw.githubusercontent.com/Userwenhuaiyang/miambandizhi11.28/main/Egern%20%E8%8A%82%E7%82%B9%E9%9D%A2%E6%9D%BF%E8%84%9A%E6%9C%AC.js"
+      timeout: 20
+widgets:
+  - name: "节点面板"
+    script_name: "egern-panel-widget"
